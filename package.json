@@ -32,7 +32,7 @@
     "homebridge": "^1.8.0 || ^2.0.0"
   },
   "scripts": {
-    "test": "node test/check-deprecated-apis.js && node test/smoke-load.js"
+    "test": "node test/check-deprecated-apis.js && node test/smoke-load.js && node --test test/lan-vanes.js test/mymu-capabilities.js"
   },
   "dependencies": {
     "interval-promise": "1.4.0",

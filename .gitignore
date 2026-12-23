@@ -5,3 +5,7 @@ yarn.lock
 *.swp
 .DS_Store
 *.tgz
+__pycache__/
+.venv/
+.env
+.kirigamine.json

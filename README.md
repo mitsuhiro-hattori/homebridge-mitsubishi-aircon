@@ -1,5 +1,7 @@
 # @ikuwow/homebridge-mitsubishi-aircon
 
+このフォークの[左右別の上下風向の実機試験](docs/ha-vanes.ja.md)は Home Assistant と室内機の宅内通信を使います。通常の Homebridge の運転操作は変更していません。
+
 [![npm](https://img.shields.io/npm/v/@ikuwow/homebridge-mitsubishi-aircon)](https://www.npmjs.com/package/@ikuwow/homebridge-mitsubishi-aircon)
 
 Homebridge plugin for Mitsubishi air conditioners that talk to the Japanese
